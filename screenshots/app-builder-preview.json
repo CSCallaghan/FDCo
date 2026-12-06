@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "First Design & Co.",
+      "hasCanvas": false,
+      "bodyTextLen": 2016,
+      "bodyTextHash": "0b6595eabeadffcd3dedc4e5fadd0be0ed95877b60f028b7d62897fba90f2189",
+      "bodyTextPrefix": "Skip to content First Design & Co. Services Work Start a project",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "First Design & Co.",
+      "hasCanvas": false,
+      "bodyTextLen": 1996,
+      "bodyTextHash": "7295b781e67cbb9c911f468aaddb05150b000f8ba6700886f54ded968cedc682",
+      "bodyTextPrefix": "Skip to content First Design & Co. Open menu GRAPHIC DESIGN STUD",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

@@ -1,0 +1,24 @@
+.title {
+    background-image: -moz-linear-gradient();display: contents 
+    color: #d70707;
+}
+.hero::before {
+  content: "content.txt";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgb(255, 255, 255); /* Semi-transparent black */
+  z-index: 0;
+}
+.hero > .text-center {
+  position: relative;
+  z-index: 1;
+    background: 
+}
+.navbar-brand {
+    font-family: fantasy
+    color: #e20303
+}
+
