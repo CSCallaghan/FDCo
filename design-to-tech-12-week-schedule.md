@@ -1,6 +1,6 @@
-# Design to Tech — 12-Week Starter Schedule
+# Design to Tech — 18-Week Starter Schedule
 
-A transition plan from graphic design into UX/UI and front-end development. Three phases: Foundations, Bridging into Code, and Synthesis.
+A transition plan from graphic design into UX/UI and front-end development. Four phases: Foundations; Bridging into Code; Synthesis; and TypeScript, Backend, and Deployment.
 
 ---
 
@@ -171,6 +171,11 @@ Check off each week as you finish it. Update the date in the notes column.
 | Web Dev Simplified | https://www.youtube.com/@WebDevSimplified |
 | MDN JavaScript guide | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide |
 | Honest UX Talks | Search your podcast app for "Honest UX Talks" |
+| freeCodeCamp TypeScript course | https://www.youtube.com/watch?v=30LWjhZzg50 |
+| freeCodeCamp Node.js and Express course | https://www.youtube.com/watch?v=Oe421EPjeBE |
+| SQLite documentation | https://www.sqlite.org/docs.html |
+| PostgreSQL documentation | https://www.postgresql.org/docs/ |
+| Vercel documentation | https://vercel.com/docs |
 
 ---
 
