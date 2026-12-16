@@ -22,8 +22,14 @@ Check off each week as you finish it. Update the date in the notes column.
 | 10 | Coding | [ ] | | |
 | 11 | Synthesis | [ ] | | |
 | 12 | Synthesis | [ ] | | |
+| 13 | Phase Four | [ ] | | |
+| 14 | Phase Four | [ ] | | |
+| 15 | Phase Four | [ ] | | |
+| 16 | Phase Four | [ ] | | |
+| 17 | Phase Four | [ ] | | |
+| 18 | Phase Four | [ ] | | |
 
-**Weeks completed:** 0 / 12
+**Weeks completed:** 0 / 18
 
 ---
 
@@ -108,6 +114,46 @@ Check off each week as you finish it. Update the date in the notes column.
 - **Type:** Project
 - **Time:** 6–8 hours
 - **Deliverable:** Ship one complete case study — research, Figma, code, live link on GitHub Pages
+
+---
+
+## Phase Four: TypeScript, Backend, and Deployment (Weeks 13–18)
+
+### Week 13 — TypeScript Fundamentals
+- **Resource:** freeCodeCamp — TypeScript course
+- **Type:** Free course
+- **Time:** 4–5 hours
+- **Deliverable:** Typed version of a small component
+
+### Week 14 — Node.js and Express Basics
+- **Resource:** freeCodeCamp — backend development course
+- **Type:** Free course
+- **Time:** 4–5 hours
+- **Deliverable:** Build a simple REST API
+
+### Week 15 — Database Fundamentals
+- **Resource:** SQLite or PostgreSQL official docs and a beginner tutorial
+- **Type:** Docs + tutorial
+- **Time:** 4–5 hours
+- **Deliverable:** Schema + migrations for the API from Week 14
+
+### Week 16 — Vercel Deployment & Environment Variables
+- **Resource:** Vercel documentation
+- **Type:** Docs
+- **Time:** 4–5 hours
+- **Deliverable:** Deploy the Week 14 API to Vercel
+
+### Week 17 — Reading the FDCo Repo
+- **Resource:** The FDCo repo itself (`server` and `src` folders)
+- **Type:** Code reading
+- **Time:** 4–5 hours
+- **Deliverable:** Write a short ARCHITECTURE.md documenting what each folder does
+
+### Week 18 — Capstone Feature
+- **Resource:** FDCo repo + notes from earlier phases
+- **Type:** Project
+- **Time:** 4–5 hours
+- **Deliverable:** Open a PR adding one new feature to the FDCo app end-to-end
 
 ---
 
