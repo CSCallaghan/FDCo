@@ -4,6 +4,29 @@ A transition plan from graphic design into UX/UI and front-end development. Thre
 
 ---
 
+## Progress Tracker
+
+Check off each week as you finish it. Update the date in the notes column.
+
+| Week | Phase | Status | Date Completed | Notes |
+|---|---|---|---|---|
+| 1 | Foundations | [ ] | | |
+| 2 | Foundations | [ ] | | |
+| 3 | Foundations | [ ] | | |
+| 4 | Foundations | [ ] | | |
+| 5 | Bridging | [ ] | | |
+| 6 | Bridging | [ ] | | |
+| 7 | Coding | [ ] | | |
+| 8 | Coding | [ ] | | |
+| 9 | Coding | [ ] | | |
+| 10 | Coding | [ ] | | |
+| 11 | Synthesis | [ ] | | |
+| 12 | Synthesis | [ ] | | |
+
+**Weeks completed:** 0 / 12
+
+---
+
 ## Phase 1: Foundations (Weeks 1–4)
 
 ### Week 1 — UX Basics & Usability
