@@ -1,5 +1,5 @@
 .title {
-    background-image: -moz-linear-gradient();display: contents 
+    background-image: -moz-linear-gradient();display: contents;
     color: #d70707;
 }
 .hero::before {
@@ -15,10 +15,10 @@
 .hero > .text-center {
   position: relative;
   z-index: 1;
-    background: 
+    background: none;
 }
 .navbar-brand {
-    font-family: fantasy
-    color: #e20303
+    font-family: fantasy;
+    color: #e20303;
 }
 
